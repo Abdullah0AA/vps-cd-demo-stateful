@@ -1,6 +1,6 @@
 import net from "node:net";
 
-const VERSION = "0.1.0";
+const VERSION = "0.2.0";
 const REDIS_HOST = process.env.REDIS_HOST || "demo-stateful-redis";
 const REDIS_PORT = Number(process.env.REDIS_PORT || "6379");
 
